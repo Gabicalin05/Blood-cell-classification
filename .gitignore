@@ -1,0 +1,7 @@
+.venv
+.idea
+.git
+results/efficientnet_b0/*.pt
+results/mobilenetv3/*.pt
+results/swin/*.pt
+__pycache__/dataset.cpython-313.pyc

@@ -1,0 +1,7 @@
+{
+  "model": "mobilenetv3_small_100",
+  "params_M": 1.53,
+  "test_macro_f1": 0.9923,
+  "test_balanced_acc": 0.9922,
+  "ms_per_image": 6.254
+}
